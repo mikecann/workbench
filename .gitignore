@@ -1,0 +1,4 @@
+__pycache__/
+pages/
+*.blend1
+.DS_Store
