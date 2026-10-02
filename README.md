@@ -2,6 +2,8 @@
 
 A 1600 × 900 × 850 mm mobile workbench with a pine frame, plywood top and shelf, and levelling casters. It comes with a 19-page, picture-first build guide in the style of IKEA instructions.
 
+There's a short video of the build here: [I got Opus 5.5 to plan my first proper woodworking project](https://youtube.com/shorts/RM9BaDnaoLQ).
+
 ![Cover of the build guide](cover.png)
 
 **[Download the build guide (PDF)](workbench-build-guide.pdf)**
