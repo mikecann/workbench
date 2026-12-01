@@ -613,7 +613,7 @@ piece(152, 46, 2400, 1200, '2400 × 1200 · 12 mm CD ply',
       [('G', 0, 0, 1316, 800), ('H', 1319, 0, 533, 800), ('H', 1855, 0, 533, 800)],
       [(0, 800, 2400, 800), (1316, 0, 1316, 800), (1852, 0, 1852, 800), (2388, 0, 2388, 800)],
       '<b>Four cuts.</b> Rip at 800, then cut G at 1316 and two H at 533.')
-p(para(14, 150, 120, 30, '<b>Spare:</b> 840 × 1220 of the 18 mm and a 2400 × 397 strip of the 12 mm. Good for a tool shelf or drawer later.', 3.2))
+p(para(14, 150, 120, 30, '<b>Spare:</b> 837 × 900 and 937 × 317 of the 18 mm, and a 2400 × 397 strip of the 12 mm. Good for a tool shelf or drawer later.', 3.2))
 p(check_box(152, 150, 110, 26, ['5 panels: A, G, J and two H', 'H is 800 × 533, not 800 × 800']))
 
 # ============ assembly steps ============
